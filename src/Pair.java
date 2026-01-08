@@ -1,4 +1,5 @@
 import java.util.Objects;
+
 class Pair<A, B> {
     private final A first;
     private final B second;
