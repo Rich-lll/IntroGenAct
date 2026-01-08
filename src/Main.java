@@ -1,7 +1,7 @@
 /*
 Unit 01 - Java Generics - Block 01 - Introduction to Java Generics
 Pair Programming Lab: Generics Boot Camp
-Names: Richard  ______________________  (______________________)
+Names: Richard
 
 Instructions:
 - Complete each TODO.

@@ -20,4 +20,5 @@ class Pair<A, B> {
     public String toString() {
         return "(%s, %s)".formatted(first, second);
     }
+
 }
